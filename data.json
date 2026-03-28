@@ -1,6 +1,6 @@
 {
   "leds": [
-    { "pin": 8, "state": "off" },
-    { "pin": 9, "state": "on" }
+    { "pin": 8, "state": "on" },
+    { "pin": 9, "state": "off" }
   ]
 }
