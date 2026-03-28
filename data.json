@@ -1,1 +1,6 @@
-
+{
+  "leds": [
+    { "id": 1, "state": "off" },
+    { "id": 2, "state": "on" }
+  ]
+}
